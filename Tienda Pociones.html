@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda de Pociones</title>
+  <style>
+    body {
+      background-color: #2b0d0d;
+      color: #f5e1e1;
+      font-family: 'Georgia', serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #5c1a1a;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 3px solid #a83232;
+    }
+    header h1 {
+      margin: 0;
+      color: #ffd6d6;
+      text-shadow: 2px 2px #000;
+    }
+    ul {
+      list-style: none;
+      padding: 20px;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    li {
+      background-color: #7a1f1f;
+      border: 2px solid #a83232;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 0 10px #a83232;
+      transition: transform 0.2s;
+    }
+    li:hover {
+      transform: scale(1.03);
+    }
+    h2 {
+      margin-top: 0;
+      color: #ffd6d6;
+    }
+    .precio {
+      font-weight: bold;
+      color: #ff9999;
+    }
+    .cantidad {
+      font-style: italic;
+      color: #f2b6b6;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5em;
+      }
+      li {
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🧪 Tienda de Pociones Rojas 🧪</h1>
+  </header>
+
+  <ul>
+    <li>
+      <h2>Poción de curación básica</h2>
+      <p>Restaura 2d4+2 puntos de vida.</p>
+      <p class="precio">Precio: 75 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Poción de curación superior</h2>
+      <p>Restaura 8d4+8 puntos de vida.</p>
+      <p class="precio">Precio: 750 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Poción magistral de curación total</h2>
+      <p>Restaura todos los puntos de vida y elimina estados.</p>
+      <p class="precio">Precio: 12,000 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 2</p>
+    </li>
+    <li>
+      <h2>Poción de trepar</h2>
+      <p>Ventaja en tiradas de Atletismo para escalar durante 1 hora.</p>
+      <p class="precio">Precio: 150 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Antitoxina (vial)</h2>
+      <p>Elimina el efecto de venenos comunes al ingerirla.</p>
+      <p class="precio">Precio: 75 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Poción de comprensión de idiomas</h2>
+      <p>Permite entender cualquier idioma hablado y escrito por 1 hora.</p>
+      <p class="precio">Precio: 375 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Poción de respiración acuática</h2>
+      <p>Permite respirar bajo el agua durante 1 hora.</p>
+      <p class="precio">Precio: 375 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Filtro de amor</h2>
+      <p>El objetivo siente afecto por la primera criatura que ve durante 1 hora.</p>
+      <p class="precio">Precio: 750 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Elixir de salud</h2>
+      <p>Cura todas las enfermedades y venenos del usuario.</p>
+      <p class="precio">Precio: 1,500 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+    <li>
+      <h2>Fuego de alquimista</h2>
+      <p>Vial que se arroja y arde causando 1d4 de daño por turno (daño persistente), hasta que se apague.</p>
+      <p class="precio">Precio: 75 piezas de oro</p>
+      <p class="cantidad">Cantidad disponible: 5</p>
+    </li>
+  </ul>
+</body>
+</html>
